@@ -1,1 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Resmi Pemerintah Desa</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Header & Navigasi -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#beranda" class="brand">
+        <div class="brand-logo" aria-hidden="true">🏛️</div>
+        <div class="brand-text">
+          <span class="brand-title">PEMERINTAH DESA</span>
+          <span class="brand-subtitle">Kecamatan • Kabupaten</span>
+        </div>
+      </a>
 
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#sotk">SOTK</a>
+        <a href="#berita">Berita</a>
+        <a href="#potensi">Potensi & UMKM</a>
+        <a href="#transparansi">Transparansi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="hero">
+    <div class="container hero-content">
+      <span class="badge">Portal Informasi & Pelayanan Publik</span>
+      <h1>Selamat Datang di Portal Resmi Desa</h1>
+      <p>
+        Media informasi terbuka mengenai profil pemerintahan, kegiatan pembangunan,
+        potensi ekonomi warga, serta transparansi anggaran desa.
+      </p>
+      <div class="hero-actions">
+        <a href="#berita" class="btn btn-primary">Lihat Kabar Desa</a>
+        <a href="#transparansi" class="btn btn-outline">Transparansi Anggaran</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ringkasan Statistik Cepat -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <strong id="statDusun">3</strong>
+        <span>Wilayah Dusun</span>
+      </div>
+      <div class="stat-card">
+        <strong id="statPerangkat">8</strong>
+        <span>Perangkat Desa</span>
+      </div>
+      <div class="stat-card">
+        <strong id="statUmkm">12+</strong>
+        <span>Potensi & UMKM</span>
+      </div>
+      <div class="stat-card">
+        <strong id="statTahun">2026</strong>
+        <span>Tahun Anggaran Aktif</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Desa -->
+  <section id="profil" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Profil & Visi Misi Desa</h2>
+        <p>Gambaran umum wilayah, tata kelola, dan arah pembangunan desa.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>Tentang Desa</h3>
+          <p>
+            Desa kami berkomitmen menghadirkan pelayanan publik yang cepat, tertib,
+            dan transparan bagi seluruh warga di setiap dusun, sekaligus mendorong
+            kemandirian ekonomi masyarakat melalui penguatan UMKM lokal dan pembangunan
+            infrastruktur berbasis kebutuhan warga.
+          </p>
+          <ul class="info-list">
+            <li><strong>Alamat Kantor:</strong> Jl. Poros Utama Desa (Balai Desa)</li>
+            <li><strong>Jam Pelayanan:</strong> Senin – Jumat, 08.00 – 14.00 WIB</li>
+            <li><strong>Wilayah Administrasi:</strong> Terdiri dari beberapa Dusun, RW, dan RT</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Visi & Misi</h3>
+          <p class="quote">
+            “Mewujudkan Tata Kelola Pemerintahan Desa yang Transparan, Melayani,
+            dan Masyarakat yang Mandiri serta Sejahtera.”
+          </p>
+          <ol class="mission-list">
+            <li>Meningkatkan kualitas pelayanan administrasi warga secara tertib dan ramah.</li>
+            <li>Mengoptimalkan keterbukaan informasi program dan anggaran desa.</li>
+            <li>Mendukung pertumbuhan UMKM, pertanian, dan potensi lokal setiap dusun.</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOTK -->
+  <section id="sotk" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Struktur Organisasi & Tata Kerja (SOTK)</h2>
+        <p>Susunan pimpinan dan perangkat pemerintahan desa.</p>
+      </div>
+      <div id="sotkContainer" class="cards-grid cards-4">
+        <p class="loading-text">Memuat data perangkat desa...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Berita & Kegiatan -->
+  <section id="berita" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Berita & Kegiatan Desa</h2>
+        <p>Informasi kegiatan kemasyarakatan, musyawarah, dan pengumuman resmi.</p>
+      </div>
+      <div id="beritaContainer" class="cards-grid cards-3">
+        <p class="loading-text">Memuat berita terbaru...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Potensi & UMKM -->
+  <section id="potensi" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Potensi Desa & Direktori UMKM</h2>
+        <p>Produk unggulan, usaha warga, dan aset potensi lokal.</p>
+      </div>
+      <div id="potensiContainer" class="cards-grid cards-3">
+        <p class="loading-text">Memuat data potensi desa...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transparansi Anggaran -->
+  <section id="transparansi" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Transparansi Program & Anggaran</h2>
+        <p>Ringkasan alokasi dan realisasi kegiatan pembangunan serta pemberdayaan desa.</p>
+      </div>
+
+      <div class="table-wrapper card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Tahun</th>
+              <th>Bidang / Program</th>
+              <th>Anggaran</th>
+              <th>Realisasi</th>
+              <th>Status / Keterangan</th>
+            </tr>
+          </thead>
+          <tbody id="transparansiBody">
+            <tr>
+              <td colspan="5" class="loading-text">Memuat data transparansi...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Pemerintah Desa</h4>
+        <p>Portal informasi resmi desa untuk pelayanan publik dan keterbukaan informasi.</p>
+      </div>
+      <div>
+        <h4>Tautan Cepat</h4>
+        <ul>
+          <li><a href="#profil">Profil Desa</a></li>
+          <li><a href="#sotk">Perangkat Desa</a></li>
+          <li><a href="#transparansi">APBDes & Transparansi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak Balai Desa</h4>
+        <p>Balai Desa • Jam Kerja: Senin–Jumat</p>
+        <p class="copyright">&copy; <span id="yearNow"></span> Pemerintah Desa. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Berita -->
+  <div class="modal" id="newsModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">&times;</button>
+      <span class="badge" id="modalCategory">Kegiatan</span>
+      <h3 id="modalTitle">Judul Berita</h3>
+      <p class="meta-date" id="modalDate"></p>
+      <div id="modalBody" class="modal-content-text"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
